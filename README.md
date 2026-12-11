@@ -1,7 +1,5 @@
 # LedgerLens — AI Document & Invoice Intelligence Platform
 
-**Live Demo:** [https://ledgerlens-demo.vercel.app](https://ledgerlens-demo.vercel.app) *(replace with your deployed Vercel URL)*
-
 LedgerLens is a B2B Accounts Payable & Document Intelligence platform that converts unstructured vendor invoices and receipts (PDF, PNG, JPG, WebP) into validated, audit-ready accounting records.
 
 ## Problem Statement
